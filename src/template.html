@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CYBER HOPPER 3D — Cybertruck vs. Blue-Haired Hippies</title>
+    <!-- INJECT_CSS -->
+  </head>
+  <body>
+    <main id="cyber-game-root" tabindex="0" aria-label="Cyber Hopper 3D Arcade Game">
+      <!-- Top Angular Cyber HUD -->
+      <header class="cyber-hud" aria-live="polite">
+        <div class="hud-stats">
+          <div class="stat-chip">
+            <span class="stat-label">SCORE</span>
+            <span id="hud-score" class="stat-value">0</span>
+          </div>
+          <div class="stat-chip stat-extra">
+            <span class="stat-label">HIGH</span>
+            <span id="hud-high" class="stat-value">0</span>
+          </div>
+          <div class="stat-chip">
+            <span class="stat-label">WAVE</span>
+            <span id="hud-wave" class="stat-value">1</span>
+          </div>
+          <div class="stat-chip">
+            <span class="stat-label">STALLS</span>
+            <span id="hud-stalls" class="stat-value">0/5</span>
+          </div>
+          <div class="stat-chip">
+            <span class="stat-label">TRUCKS</span>
+            <span id="hud-lives" class="stat-value">▲▲▲</span>
+          </div>
+        </div>
+
+        <div class="hud-meters-and-actions">
+          <div class="battery-box" title="48V Battery Remaining">
+            <span class="meter-tag">48V</span>
+            <div class="meter-track">
+              <div id="hud-battery-bar" class="meter-fill"></div>
+            </div>
+          </div>
+
+          <div class="hud-toolbar">
+            <button type="button" id="btn-horn" class="cyber-icon-btn" title="Cyber-Horn (Space / H)">
+              📢 <span class="btn-label">HORN</span>
+            </button>
+            <button type="button" id="btn-cam" class="cyber-icon-btn" title="Switch Camera Angle (C)">
+              🎥 <span id="cam-label" class="btn-label">ARCADE</span>
+            </button>
+            <button type="button" id="btn-mute" class="cyber-icon-btn" title="Toggle Audio (M)" aria-label="Toggle Audio">
+              🔊
+            </button>
+            <button type="button" id="btn-pause" class="cyber-icon-btn" title="Pause Game (P)" aria-label="Pause Game">
+              ⏸
+            </button>
+            <button type="button" id="btn-fullscreen" class="cyber-icon-btn" title="Fullscreen (F)" aria-label="Toggle Fullscreen">
+              ⛶
+            </button>
+            <button type="button" id="btn-embed" class="cyber-icon-btn accent" title="Embed Game on Website">
+              &lt;/&gt; <span class="btn-label">EMBED</span>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <!-- Center Title / Status Overlay -->
+      <section id="cyber-overlay" class="cyber-overlay">
+        <div class="overlay-card">
+          <div class="cyber-badge">48V EXOSKELETON EDITION</div>
+          <h1 id="overlay-title" class="overlay-title">CYBER HOPPER 3D</h1>
+          <p id="overlay-subtitle" class="overlay-subtitle">
+            Dodge the Blue-Haired Hippies &amp; Peace Vans. Ride Solar Barges across the Kombucha Canal to dock all 5 Cybertrucks at the Superchargers!
+          </p>
+
+          <div id="controls-hint" class="controls-grid">
+            <div><kbd>WASD</kbd> / <kbd>Arrows</kbd> Hop</div>
+            <div><kbd>Space</kbd> Cyber-Horn</div>
+            <div><kbd>C</kbd> 3D Camera</div>
+            <div><kbd>Swipe</kbd> / <kbd>Tap</kbd> Mobile</div>
+          </div>
+
+          <div class="overlay-actions">
+            <button type="button" id="btn-start" class="cyber-primary-btn">
+              LAUNCH CYBERTRUCK
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- On-Screen Touch / Compact Embed Controls -->
+      <nav class="touch-controls" aria-label="Touch directional controls">
+        <div class="dpad">
+          <button type="button" data-dir="up" class="dpad-btn up" aria-label="Hop Forward">▲</button>
+          <button type="button" data-dir="left" class="dpad-btn left" aria-label="Hop Left">◀</button>
+          <button type="button" data-dir="down" class="dpad-btn down" aria-label="Hop Back">▼</button>
+          <button type="button" data-dir="right" class="dpad-btn right" aria-label="Hop Right">▶</button>
+        </div>
+        <button type="button" id="btn-touch-horn" class="touch-horn-btn" aria-label="Honk Cyber-Horn">
+          HORN
+        </button>
+      </nav>
+    </main>
+
+    <!-- Native Modal Dialog for Website Embed Code -->
+    <dialog id="embed-dialog" closedby="any" aria-labelledby="embed-dialog-title">
+      <div class="dialog-inner">
+        <h2 id="embed-dialog-title">Embed Cyber Hopper 3D</h2>
+        <p class="dialog-desc">
+          Drop this responsive snippet into any website, blog post, or CMS. The WebGL 3D engine &amp; container-query HUD automatically adapt to any width or aspect ratio.
+        </p>
+
+        <label class="code-label" for="embed-snippet">Responsive Iframe Snippet</label>
+        <textarea id="embed-snippet" class="code-box" rows="5" readonly></textarea>
+
+        <div class="dialog-actions">
+          <button type="button" id="btn-copy-embed" class="cyber-primary-btn small">
+            Copy Snippet
+          </button>
+          <a href="./embed-demo.html" target="_blank" rel="noopener" class="cyber-link-btn">
+            Open Live Website Embed Demo ↗
+          </a>
+          <form method="dialog">
+            <button value="close" class="cyber-secondary-btn" autofocus>Close</button>
+          </form>
+        </div>
+      </div>
+    </dialog>
+
+    <!-- INJECT_JS -->
+  </body>
+</html>

@@ -1,0 +1,19 @@
+{
+  "name": "cyber-frogger-3d",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "High-resolution embeddable 3D Cybertruck Frogger game",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build && node scripts/build-standalone.mjs",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.187.0",
+    "typescript": "^5.8.0",
+    "vite": "^6.2.0"
+  }
+}
