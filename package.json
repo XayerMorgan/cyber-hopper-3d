@@ -3,6 +3,11 @@
   "version": "1.0.0",
   "type": "module",
   "description": "High-resolution embeddable 3D Cybertruck Frogger game",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/XayerMorgan/cyber-hopper-3d.git"
+  },
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build && node scripts/build-standalone.mjs",
